@@ -61,6 +61,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
+
             var textValue by remember { mutableStateOf(textValues[0]) }
             val textState = rememberTextFieldState()
             LaunchedEffect(true) {
